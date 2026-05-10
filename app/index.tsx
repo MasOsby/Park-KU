@@ -44,7 +44,7 @@ export default function HomeScreen() {
       >
         <ThemedView style={styles.header}>
           <ThemedText type="title" style={styles.title}>
-            PARK-KU
+            Find Your Spot
           </ThemedText>
         </ThemedView>
         <TextInput
@@ -63,9 +63,32 @@ export default function HomeScreen() {
             },
           ]}
         />
-        <ParkingCard name="KU Lot 91" spots={50} />
-        <ParkingCard name="KU Lot 90" spots={100} />
-        <ParkingCard name="KU Lot 40" spots={10} />
+        <ParkingCard name="Lot 61: Sunnyside & Illinois" spots={50} />
+        <ParkingCard name="Lot 90: Rec Center" spots={340} />
+        <ParkingCard name="Lot 50: JRP" spots={113} />
+        <ParkingCard name="Lot 91: Spencer Museum of Art" spots={0} />
+        <ParkingCard name="Lot 93: N. Stouffer Place" spots={0} />
+        <ParkingCard name="Lot 117: E. Watkins Health Ctr." spots={0} />
+        <ParkingCard name="Lot 125: Hoglund" spots={0} />
+        <ParkingCard name="Lot 127: N. Downs Hall" spots={0} />
+        <ParkingCard name="Lot 202: W. Housing Maintenance" spots={0} />
+        <ParkingCard name="Lot 206: E. Nichols Hall" spots={0} />
+        <ParkingCard name="Lot 214: Smissman & Bridwell Labs" spots={0} />
+        <ParkingCard name="Lot 215: E. McCollum Labs" spots={0} />
+        <ParkingCard name="Lot 218: Shenk Sports Complex" spots={0} />
+        <ParkingCard name="Lot 219: Warehouse" spots={0} />
+        <ParkingCard name="Lot 220: Vehicle Maintenance" spots={0} />
+        <ParkingCard name="Lot 222: W. Youngberg Hall" spots={0} />
+        <ParkingCard name="Lot 224: S. Higuchi Hall" spots={0} />
+        <ParkingCard name="Lot 225: MRB" spots={0} />
+        <ParkingCard name="Lot 226: Library Annex" spots={0} />
+        <ParkingCard
+          name="Lot 300A-D: Lied Center & Dole Institute"
+          spots={0}
+        />
+        <ParkingCard name="Lot 302: Research Circle" spots={0} />
+        <ParkingCard name="Lot 501: St. Andrews Facility" spots={0} />
+        <ParkingCard name="Lot 504: St. Andrews Facility" spots={0} />
       </ScrollView>
     </ThemedView>
   );

@@ -20,6 +20,6 @@ const styles = StyleSheet.create({
     padding: 16,
     borderRadius: 16,
     marginTop: 12,
-    backgroundColor: "white",
+    backgroundColor: "#A9A9A9",
   },
 });
